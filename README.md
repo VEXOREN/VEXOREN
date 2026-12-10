@@ -41,9 +41,9 @@
 
 ### 🏆 Key Achievements & Certifications
 
-* ✅ **CCNA: Introduction to Networks** – Issued by Cisco Networking Academy (March 2026)
-* 🛡️ **Validated Security Researcher** – Successfully reported security misconfigurations for **Clarivate** via HackerOne.
-* 🎓 **AGH University of Krakow** – Pursuing B.S. in Cybersecurity.
+* ✅ **CCNA: Introduction to Networks** - Issued by Cisco Networking Academy (March 2026)
+* 🛡️ **Validated Security Researcher** - Successfully reported security misconfigurations for **Clarivate** via HackerOne.
+* 🎓 **AGH University of Krakow** - Pursuing B.S. in Cybersecurity.
 
 ---
 

@@ -15,14 +15,18 @@
 ---
 
 ## 👨‍💻 Professional Summary
-*I am a highly motivated **Cybersecurity Student** at AGH University of Krakow, focusing on **Network Infrastructure** and **Threat Analysis**. I combine academic knowledge with practical experience gained through **Bug Bounty** hunting.*
+Cybersecurity student at AGH University of Krakow, interested in network defense and application security. I also practice security research through bug bounty programs.
 
 ---
 
-## 🎯 Current Focus & Goals
-🌐 **CCNA Certified** | 🛡️ **SOC Analyst Path**
+🌐 **Completed: CCNA: Introduction to Networks (Cisco Networking Academy)**
 
 </div>
+
+### Featured Projects
+
+- [Suricata homelab](https://github.com/VEXOREN/homelab-ids-nmap-detection): segmented a lab network with OPNsense and verified IDS alerts in Wireshark.
+- [IPv4 subnetting trainer](https://github.com/VEXOREN/net-app): built an offline-first TypeScript app with Supabase authorization tests.
 
 ### 🛠️ Technical Arsenal
 
@@ -41,7 +45,7 @@
 
 ### 🏆 Key Achievements & Certifications
 
-* ✅ **CCNA: Introduction to Networks** - Issued by Cisco Networking Academy (March 2026)
+* ✅ **CCNA: Introduction to Networks** (Cisco Networking Academy course, completed March 2026)
 * 🛡️ **Validated Security Researcher** - Successfully reported security misconfigurations for **Clarivate** via HackerOne.
 * 🎓 **AGH University of Krakow** - Pursuing B.S. in Cybersecurity.
 

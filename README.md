@@ -28,18 +28,11 @@ Cybersecurity student at AGH University of Krakow, interested in network defense
 - [Suricata homelab](https://github.com/VEXOREN/homelab-ids-nmap-detection): segmented a lab network with OPNsense and verified IDS alerts in Wireshark.
 - [IPv4 subnetting trainer](https://github.com/VEXOREN/net-app): built an offline-first TypeScript app with Supabase authorization tests.
 
-### 🛠️ Technical Arsenal
+### 🛠️ Technical Focus
 
-<div align="center">
-
-| **Networking & Security** | **Scripting & Automation** | **Tools & Platforms** | **Frontend** | **Backend** |
-| :--- | :--- | :--- | :--- | :--- |
-| ![Cisco](https://img.shields.io/badge/Cisco-049fd9?style=flat-square&logo=cisco&logoColor=white) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) | ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white) |
-| ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white) | ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white) | ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kali-linux&logoColor=white) | ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) | ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) |
-| ![TCP/IP](https://img.shields.io/badge/TCP/IP-Network-blue) | ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white) | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) |
-| ![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square) | ![Nmap](https://img.shields.io/badge/Nmap-Scan-gray) | ![HackerOne](https://img.shields.io/badge/HackerOne-Researcher-blue) | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) | ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=flat-square&logo=mysql&logoColor=white) |
-
-</div>
+- **Networking & defense:** TCP/IP, subnets and VLANs, OPNsense, Suricata, Wireshark
+- **Development & automation:** TypeScript, React, Python, Bash
+- **Systems & data:** Linux, Docker, PostgreSQL, Supabase
 
 ---
 

@@ -1,11 +1,11 @@
-<img width="100%" src="./vexoren.gif" alt="VEXOREN — a terminal decodes my handle">
+<img width="100%" src="./vexoren.gif" alt="VEXOREN — Access granted">
 
 <picture>
   <source media="(max-width: 700px)" srcset="./assets/identity-sm.gif">
-  <img src="./assets/identity.gif" width="100%" alt="Wojciech Aleksander. B.S. Cybersecurity student at AGH University of Krakow. I trace alerts back to packets, build networking tools and study application security through bug bounty programs.">
+  <img src="./assets/identity.gif" width="100%" alt="Wojciech Aleksander. B.Eng. Cybersecurity student at AGH University of Krakow. I trace alerts back to packets and study app security through bug bounty programs.">
 </picture>
 
-<p align="center"><a href="https://vex-workbench.netlify.app/"><img width="97%" src="./assets/portfolio.png" alt="Portfolio — Vexoren"></a><br><a href="https://www.linkedin.com/in/wojciech-aleksander"><img width="32%" src="./assets/linkedin.png" alt="LinkedIn"></a> <a href="mailto:w.aleksander05@gmail.com"><img width="32%" src="./assets/mail.png" alt="Email"></a> <a href="https://github.com/VEXOREN?tab=repositories"><img width="32%" src="./assets/repos.png" alt="All repos"></a></p>
+<p align="center"><a href="https://vex-workbench.netlify.app/"><img width="97%" src="./assets/portfolio.png" alt="Portfolio — vex-workbench.netlify.app"></a><br><a href="https://www.linkedin.com/in/wojciech-aleksander"><img width="32%" src="./assets/linkedin.png" alt="LinkedIn"></a> <a href="mailto:w.aleksander05@gmail.com"><img width="32%" src="./assets/mail.png" alt="Email"></a> <a href="https://github.com/VEXOREN?tab=repositories"><img width="32%" src="./assets/repos.png" alt="All repos"></a></p>
 
 <p>
 <a href="https://github.com/VEXOREN/homelab-ids-nmap-detection"><picture>
@@ -24,12 +24,10 @@
 
 <picture>
   <source media="(max-width: 700px)" srcset="./assets/milestones-sm.gif">
-  <img src="./assets/milestones.gif" width="100%" alt="CERT Polska Bug Bounty (hack.cert.pl). I reported personal data exposure (6.9 Medium under CVSS 4.0). I received a bounty for the first report. On retest, I found the fix was incomplete (8.7 High under CVSS 4.0). The second report was confirmed and the issue fully resolved. I completed Cisco Networking Academy’s CCNA: Introduction to Networks course in March 2026.">
+  <img src="./assets/milestones.gif" width="100%" alt="CERT Polska Bug Bounty (hack.cert.pl), CVSS 4.0. Personal data exposure (6.9 Medium). Fixed · Bounty awarded. Access control bypass on retest (8.7 High). Confirmed · Fixed. Cisco Networking Academy. I completed the CCNA: Introduction to Networks course in March 2026.">
 </picture>
 
 <picture>
   <source media="(max-width: 700px)" srcset="./assets/stack-sm.gif">
-  <img src="./assets/stack.gif" width="100%" alt="Network defense with TCP/IP, VLANs, OPNsense, Suricata and Wireshark. Development with TypeScript, React, Python and Bash. Systems and data with Linux, Docker, PostgreSQL and Supabase.">
+  <img src="./assets/stack.gif" width="100%" alt="Network defense — TCP/IP, VLANs, OPNsense, Suricata, Wireshark. Development — TypeScript, React, Python, Bash. Systems and data — Linux, Docker, PostgreSQL, Supabase. AppSec — Burp Suite, Nmap, ffuf.">
 </picture>
-
-<img width="100%" src="./stats.gif" alt="My public non-fork repositories, authored commits on default branches excluding automated profile updates, monthly activity and languages by code size.">

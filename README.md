@@ -5,7 +5,7 @@
   <img src="./assets/identity.gif" width="100%" alt="Wojciech Aleksander. B.S. Cybersecurity student at AGH University of Krakow. I trace alerts back to packets, build networking tools and study application security through bug bounty programs.">
 </picture>
 
-<p align="center"><a href="https://www.linkedin.com/in/wojciech-aleksander"><img width="32%" src="./assets/linkedin.png" alt="LinkedIn"></a> <a href="mailto:w.aleksander05@gmail.com"><img width="32%" src="./assets/mail.png" alt="Email"></a> <a href="https://github.com/VEXOREN?tab=repositories"><img width="32%" src="./assets/repos.png" alt="All repos"></a></p>
+<p align="center"><a href="https://vex-workbench.netlify.app/"><img width="97%" src="./assets/portfolio.png" alt="Portfolio — Vexoren"></a><br><a href="https://www.linkedin.com/in/wojciech-aleksander"><img width="32%" src="./assets/linkedin.png" alt="LinkedIn"></a> <a href="mailto:w.aleksander05@gmail.com"><img width="32%" src="./assets/mail.png" alt="Email"></a> <a href="https://github.com/VEXOREN?tab=repositories"><img width="32%" src="./assets/repos.png" alt="All repos"></a></p>
 
 <a href="https://github.com/VEXOREN/homelab-ids-nmap-detection"><picture>
   <source media="(max-width: 700px)" srcset="./assets/suricata-sm.gif">

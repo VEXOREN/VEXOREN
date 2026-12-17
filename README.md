@@ -24,7 +24,7 @@
 
 <picture>
   <source media="(max-width: 700px)" srcset="./assets/milestones-sm.gif">
-  <img src="./assets/milestones.gif" width="100%" alt="I earned a bounty for one report on hack.cert.pl. A second report is pending. I completed Cisco Networking Academy’s CCNA: Introduction to Networks course in March 2026.">
+  <img src="./assets/milestones.gif" width="100%" alt="CERT Polska Bug Bounty (hack.cert.pl). I reported personal data exposure (6.9 Medium under CVSS 4.0). I received a bounty for the first report. On retest, I found the fix was incomplete (8.7 High under CVSS 4.0). The second report was confirmed and the issue fully resolved. I completed Cisco Networking Academy’s CCNA: Introduction to Networks course in March 2026.">
 </picture>
 
 <picture>

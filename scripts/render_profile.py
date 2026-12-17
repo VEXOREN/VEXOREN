@@ -2,6 +2,7 @@
 from pathlib import Path
 from functools import lru_cache
 import html
+import math
 import os
 from PIL import Image, ImageDraw, ImageFont
 
@@ -49,10 +50,14 @@ def terminal(command,t):
     rect(0,0,W,46,TOP)
     x=text(21,24,'vexoren@github',MINT,22,True)
     phase=(t+{'whoami':60,'ls ~/projects':44,'cat ~/milestones.log':28,'cat ~/stack.conf':12}[command])%72
-    if 1<=phase<=4:
-        command=command[:round(len(command)*(phase-1)/4)]
-    x=text(x,24,' $ '+command,WHITE,22,True)
-    if 1<=phase<=4 or t%12<7:rect(x+10,15,11,18,MINT)
+    typing = 1 <= phase <= 4
+    prefix = command[:round(len(command)*(phase-1)/4)] if typing else command
+    if typing and command == 'cat ~/milestones.log':
+        end = text(x,24,' $ '+command,TEXT,22,True)
+        text(x,24,' $ '+prefix,WHITE,22,True)
+    else:
+        end = text(x,24,' $ '+prefix,WHITE,22,True)
+    if typing or t%12<7:rect(end+10,15,11,18,MINT)
     for i,c in enumerate([MINT,CYAN,CORAL]):
         rect(W-70+18*i,19,9,9,c)
 
@@ -126,25 +131,28 @@ def portrait(t):
 NAME = 'Wojciech Aleksander'
 ROLE = 'B.Eng. Cybersecurity student'
 SCHOOL = 'AGH University of Krakow'
-BIO = ['I trace alerts back to packets and study app', 'security through bug bounty programs.']
+BIO = [
+    'I trace network alerts back to packets,',
+    'build tools for my networking labs and',
+    'study app security through bug bounties.',
+]
 
 def bio(t):
-    panel(360 if mobile else 294)
+    panel(360 if mobile else 327)
     terminal('whoami',t)
     portrait(t)
-    paste(24,73 if mobile else 71,2 if mobile else 3)
+    paste(24,73 if mobile else 87,2 if mobile else 3)
     x=172 if mobile else 238
     text(x,98,NAME,WHITE,36 if mobile else 42,True)
     text(x,144,ROLE,MINT,26 if mobile else 28,True)
     text(x,179,SCHOOL,TEXT,25)
     if mobile:
         rect(26,214,W-52,2,LINE)
-        text(27,248,'I trace network alerts back to packets,',WHITE,25)
-        text(27,285,'build tools for my networking labs and',WHITE,25)
-        text(27,322,'study app security through bug bounties.',WHITE,25)
-    else:
-        text(x,224,BIO[0],WHITE,24)
-        text(x,257,BIO[1],WHITE,24)
+    for i, line in enumerate(BIO):
+        if mobile:
+            text(27,248+i*37,line,WHITE,25)
+        else:
+            text(x,224+i*33,line,WHITE,24)
 
 def monitor(t):
     t %= 24
@@ -179,7 +187,25 @@ def report(t):
     path(WHITE if t%12<9 else VIOLET,24,26,27,29,32,23)
     path(VIOLET,24,25,27,28,32,22)
 
+def radar(t):
+    p.ellipse((2,2,38,38),fill=DARK,outline=BLUE)
+    for r in (6,12,17):
+        p.ellipse((20-r,20-r,20+r,20+r),outline=LINE)
+    path(SHADE,3,20,37,20)
+    path(SHADE,20,3,20,37)
+    for lag, color in [(3,LINE),(2,SHADE),(1,SEA),(0,CYAN)]:
+        angle=(t-lag)*math.tau/24
+        path(color,20,20,20+round(17*math.sin(angle)),20-round(17*math.cos(angle)))
+    for x,y in [(15,10),(28,15),(12,26),(25,30)]:
+        box(x-1,y-1,3,3,BLUE)
+        box(x,y,1,1,WHITE)
+    box(19,19,3,3,WHITE)
+
 projects=[
+ ('wazuh','Wazuh SIEM Detection Lab',BLUE,radar,
+  ['I linked host logs and Suricata alerts in Wazuh.', 'My rule reduced six alerts per scan to one.'],
+  ['I linked host logs and Suricata alerts', 'in Wazuh. My rule reduced six alerts', 'per scan to one.'],
+  'https://github.com/VEXOREN/wazuh-siem-detection-lab'),
  ('suricata','Suricata homelab',MINT,monitor,
   ['I matched IDS alerts to packets in Wireshark','on a network I segmented with OPNsense.'],
   ['I matched IDS alerts to packets in','Wireshark on a network I segmented','with OPNsense.'],
@@ -213,7 +239,7 @@ def project(idx,t):
 
 FINDINGS = [
     ('Personal data exposure','6.9','Medium','#ffca74','Fixed · Bounty awarded'),
-    ('Access control bypass on retest','8.7','High','#ff8c94','Confirmed · Fixed'),
+    ('Patch bypass on retest','8.7','High','#ff8c94','Confirmed · Fixed'),
 ]
 
 def history(t):
@@ -244,7 +270,7 @@ STACK = [
     ('Network defense', ['TCP/IP, VLANs, OPNsense,', 'Suricata, Wireshark'], MINT),
     ('Development', ['TypeScript, React, Python, Bash'], CYAN),
     ('Systems and data', ['Linux, Docker, PostgreSQL, Supabase'], VIOLET),
-    ('AppSec', ['Burp Suite, Nmap, ffuf'], CORAL),
+    ('AppSec', ['Burp Suite, Nmap, ffuf'], MINT),
 ]
 
 def stack(t):
@@ -282,21 +308,21 @@ def stack(t):
 
 
 def portfolio():
-    panel(86,960)
-    rect(0,0,960,86,MINT)
-    rect(2,2,956,82,'#09242a')
+    panel(74,642)
+    rect(0,0,642,74,MINT)
+    rect(2,2,638,70,'#09242a')
     pixels(24,24)
     p.ellipse((1,1,22,22),outline=MINT,width=2)
     p.ellipse((7,1,16,22),outline=MINT)
     for y in (8,15):box(2,y,20,1,MINT)
-    paste(23,19,2)
-    text(90,44,'Portfolio',MINT,36,True)
-    text(336,44,'vex-workbench.netlify.app',WHITE,30)
+    paste(18,13,2)
+    text(82,38,'Portfolio',MINT,30,True)
+    text(263,38,'vex-workbench.netlify.app',WHITE,22)
     pixels(14,14)
     path(MINT,1,12,12,1,12,10)
     path(MINT,3,1,12,1,12,10)
     path(MINT,2,12,12,2)
-    paste(898,28,2)
+    paste(593,23,2)
     img.save(ART/'portfolio.png')
 
 def contact(name,title,color):
@@ -304,6 +330,11 @@ def contact(name,title,color):
     rect(0,0,316,74,color)
     rect(2,2,312,70,DARK)
     pixels(21,19)
+    if name=='cv':
+        box(9,1,2,11,color)
+        for i in range(2):
+            path(color,4,7+i,9,12+i,10,12+i,15,7+i)
+        path(color,1,13,1,17,18,17,18,13)
     if name=='linkedin':
         box(1,1,16,16,color);box(4,7,2,8,BG);box(4,4,2,2,BG)
         box(8,7,2,8,BG);box(10,7,4,2,BG);box(13,8,2,7,BG)
@@ -322,7 +353,7 @@ def contact(name,title,color):
 
 def animate(name,paint):
     frames=[]
-    for tick in range(72 if name in ("identity","suricata","milestones","stack") else 24):
+    for tick in range(72 if name in ("identity",projects[0][0],"milestones","stack") else 24):
         paint(tick)
         frames.append(img.quantize(colors=128,method=Image.Quantize.MEDIANCUT,dither=Image.Dither.NONE))
     out=ART/(name+('-sm' if mobile else '')+'.gif')
@@ -345,6 +376,7 @@ def main() -> None:
         animate('stack',stack)
     W=960
     portfolio()
+    contact('cv','View CV',CYAN)
     contacts=[
         ('linkedin','LinkedIn',MINT,'https://www.linkedin.com/in/wojciech-aleksander'),
         ('mail','Email',CYAN,'mailto:w.aleksander05@gmail.com'),
@@ -359,7 +391,9 @@ def main() -> None:
     stack_alt = ' '.join(f"{title} — {' '.join(lines)}." for title,lines,_ in STACK)
     parts=['<img width="100%" src="./vexoren.gif" alt="VEXOREN — Access granted">',
            picture('identity',f"{NAME}. {ROLE} at {SCHOOL}. {' '.join(BIO)}"),
-           '<p align="center"><a href="https://vex-workbench.netlify.app/"><img width="97%" src="./assets/portfolio.png" alt="Portfolio — vex-workbench.netlify.app"></a><br>'+' '.join(buttons)+'</p>',
+           '<p align="center"><a href="https://vex-workbench.netlify.app/"><img width="65%" src="./assets/portfolio.png" alt="Portfolio — vex-workbench.netlify.app"></a> '
+           '<a href="https://vex-workbench.netlify.app/Wojciech_Aleksander_CV.pdf"><img width="32%" src="./assets/cv.png" alt="View CV — Wojciech Aleksander (PDF)"></a><br>'
+           +' '.join(buttons)+'</p>',
            '<p>\n'+'\n'.join(picture(name,title+'. '+' '.join(description),link) for name,title,_,_,description,_,link in projects)+'\n</p>',
            picture('milestones',milestones_alt),
            picture('stack',stack_alt)]

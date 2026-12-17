@@ -7,6 +7,7 @@
 
 <p align="center"><a href="https://vex-workbench.netlify.app/"><img width="97%" src="./assets/portfolio.png" alt="Portfolio — Vexoren"></a><br><a href="https://www.linkedin.com/in/wojciech-aleksander"><img width="32%" src="./assets/linkedin.png" alt="LinkedIn"></a> <a href="mailto:w.aleksander05@gmail.com"><img width="32%" src="./assets/mail.png" alt="Email"></a> <a href="https://github.com/VEXOREN?tab=repositories"><img width="32%" src="./assets/repos.png" alt="All repos"></a></p>
 
+<p>
 <a href="https://github.com/VEXOREN/homelab-ids-nmap-detection"><picture>
   <source media="(max-width: 700px)" srcset="./assets/suricata-sm.gif">
   <img src="./assets/suricata.gif" width="100%" alt="Suricata homelab. I matched IDS alerts to packets in Wireshark on a network I segmented with OPNsense.">
@@ -19,6 +20,7 @@
   <source media="(max-width: 700px)" srcset="./assets/sentinel-sm.gif">
   <img src="./assets/sentinel.gif" width="100%" alt="Simple Log Sentinel. My Python script groups failed logins by IP and flags addresses that cross a threshold.">
 </picture></a>
+</p>
 
 <picture>
   <source media="(max-width: 700px)" srcset="./assets/milestones-sm.gif">

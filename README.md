@@ -24,7 +24,7 @@
 
 <picture>
   <source media="(max-width: 700px)" srcset="./assets/milestones-sm.gif">
-  <img src="./assets/milestones.gif" width="100%" alt="I reported security misconfigurations to Clarivate through HackerOne. I completed Cisco Networking Academy’s CCNA: Introduction to Networks course in March 2026.">
+  <img src="./assets/milestones.gif" width="100%" alt="I earned a bounty for one report on hack.cert.pl. A second report is pending. I completed Cisco Networking Academy’s CCNA: Introduction to Networks course in March 2026.">
 </picture>
 
 <picture>

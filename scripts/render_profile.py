@@ -388,11 +388,11 @@ def main() -> None:
     milestones_alt = 'CERT Polska Bug Bounty (hack.cert.pl), CVSS 4.0. ' + ' '.join(
         f"{title} ({score} {severity}). {status}." for title,score,severity,_,status in FINDINGS
     ) + ' Cisco Networking Academy. I completed the CCNA: Introduction to Networks course in March 2026.'
-    stack_alt = ' '.join(f"{title} — {' '.join(lines)}." for title,lines,_ in STACK)
-    parts=['<img width="100%" src="./vexoren.gif" alt="VEXOREN — Access granted">',
+    stack_alt = ' '.join(f"{title}: {' '.join(lines)}." for title,lines,_ in STACK)
+    parts=['<img width="100%" src="./vexoren.gif" alt="VEXOREN: Access granted">',
            picture('identity',f"{NAME}. {ROLE} at {SCHOOL}. {' '.join(BIO)}"),
-           '<p align="center"><a href="https://vex-workbench.netlify.app/?mode=security"><img width="65%" src="./assets/portfolio.png" alt="Portfolio — vex-workbench.netlify.app"></a> '
-           '<a href="https://vex-workbench.netlify.app/Wojciech_Aleksander_CV.pdf"><img width="32%" src="./assets/cv.png" alt="View CV — Wojciech Aleksander (PDF)"></a><br>'
+           '<p align="center"><a href="https://vex-workbench.netlify.app/?mode=security"><img width="65%" src="./assets/portfolio.png" alt="Portfolio: vex-workbench.netlify.app"></a> '
+           '<a href="https://vex-workbench.netlify.app/Wojciech_Aleksander_CV.pdf"><img width="32%" src="./assets/cv.png" alt="View CV: Wojciech Aleksander (PDF)"></a><br>'
            +' '.join(buttons)+'</p>',
            '<p>\n'+'\n'.join(picture(name,title+'. '+' '.join(description),link) for name,title,_,_,description,_,link in projects)+'\n</p>',
            picture('milestones',milestones_alt),

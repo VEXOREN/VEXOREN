@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="316" height="74" viewBox="0 0 316 74" color="#be9bff" fill="currentColor">
+  <title>Write-ups</title>
+  <rect x="1" y="1" width="314" height="72" stroke="currentColor" stroke-width="2" fill="#071522"/>
+  <path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" d="M25 17h20l11 11v29H25ZM45 17v12h11M31 36h19M31 43h19M31 50h12"/>
+  <text x="79" y="45" font-family="Consolas, 'Liberation Mono', monospace" font-size="26" font-weight="bold" textLength="145" lengthAdjust="spacingAndGlyphs">Write-ups</text>
+  <path d="m279 29 8 8-8 8" stroke="currentColor" stroke-width="4" fill="none" stroke-linecap="square" shape-rendering="crispEdges"/>
+</svg>

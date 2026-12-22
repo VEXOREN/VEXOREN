@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="316" height="74" viewBox="0 0 316 74" color="#45f9b2" fill="currentColor">
+  <title>Portfolio</title>
+  <rect x="1" y="1" width="314" height="72" stroke="currentColor" stroke-width="2" fill="#09242a"/>
+  <g fill="none" stroke="currentColor" stroke-width="2.6" shape-rendering="crispEdges">
+      <circle cx="40" cy="37" r="20"/>
+      <ellipse cx="40" cy="37" rx="9" ry="20"/>
+      <path d="M21 30h38M21 44h38"/>
+    </g>
+  <text x="79" y="45" font-family="Consolas, 'Liberation Mono', monospace" font-size="26" font-weight="bold" textLength="145" lengthAdjust="spacingAndGlyphs">Portfolio</text>
+  <path d="m279 29 8 8-8 8" stroke="currentColor" stroke-width="4" fill="none" stroke-linecap="square" shape-rendering="crispEdges"/>
+</svg>

@@ -239,7 +239,7 @@ def project(idx,t):
 
 FINDINGS = [
     ('Personal data exposure','6.9','Medium','#ffca74','Fixed · Bounty awarded'),
-    ('Patch bypass on retest','8.7','High','#ff8c94','Confirmed · Fixed'),
+    ('Patch not on prod','8.7','High','#ff8c94','Fixed · Bounty awarded'),
 ]
 
 def history(t):

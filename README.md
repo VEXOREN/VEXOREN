@@ -28,7 +28,7 @@
 
 <picture>
   <source media="(max-width: 700px)" srcset="./assets/milestones-sm.gif">
-  <img src="./assets/milestones.gif" width="100%" alt="CERT Polska Bug Bounty (hack.cert.pl), CVSS 4.0. Personal data exposure (6.9 Medium). Fixed · Bounty awarded. Patch bypass on retest (8.7 High). Confirmed · Fixed. Cisco Networking Academy. I completed the CCNA: Introduction to Networks course in March 2026.">
+  <img src="./assets/milestones.gif" width="100%" alt="CERT Polska Bug Bounty (hack.cert.pl), CVSS 4.0. Personal data exposure (6.9 Medium). Fixed · Bounty awarded. Patch not on prod (8.7 High). Fixed · Bounty awarded. Cisco Networking Academy. I completed the CCNA: Introduction to Networks course in March 2026.">
 </picture>
 
 <picture>
